@@ -1,0 +1,623 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>The Branded You</title>
+<meta name="claude:search" content="Landing page for The Branded You, a faith-based custom tee brand. Editorial fashion-campaign layout with a giant ghost watermark, bracket navigation, a yellow collection banner, product row, ticket-style order form, FAQ and a full-width yellow footer wordmark. Black, white and electric yellow.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap">
+<style>
+/* Layout: editorial fashion campaign. Pale grey ground, giant ghost wordmark behind a centred hero tee, bracket nav, black/yellow pixel checker motif, yellow banner + yellow footer wordmark as the only colour blocks. */
+:root{
+  --bg:#F3F3F1;
+  --card:#FFFFFF;
+  --ink:#0A0A0A;
+  --muted:#6E6E6A;
+  --line:#DDDDD8;
+  --ghost:#E9E9E6;
+  --yellow:#F2FF1F;
+  --f:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1240px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.up{text-transform:uppercase}
+
+/* checker motif */
+.chk{display:block;background:conic-gradient(var(--ink) 25%,transparent 0 50%,var(--ink) 0 75%,transparent 0) 0 0}
+
+
+/* bar + info row */
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding-block:22px;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:1.35rem;letter-spacing:-.04em}
+.links{display:flex;gap:28px;font-size:.85rem;font-weight:500}
+.links a:hover{text-decoration:underline;text-underline-offset:4px}
+.bar-end{justify-self:end}
+.pill{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;font:600 .85rem var(--f);padding:11px 12px 11px 20px;border-radius:999px;border:0;cursor:pointer}
+.pill b{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--yellow);color:var(--ink);font-size:.8rem}
+.pill.y{background:var(--yellow);color:var(--ink)}
+.pill.y b{background:var(--ink);color:var(--yellow)}
+@media(max-width:860px){.bar{grid-template-columns:1fr auto}.links{display:none}}
+
+.info{display:grid;grid-template-columns:1fr auto 1fr auto;align-items:center;gap:24px;padding-block:22px;border-bottom:1px solid var(--line)}
+.info .a{font-size:1.15rem;font-weight:500;line-height:1.15;letter-spacing:-.01em}
+.info .c{font-size:.85rem;font-weight:500;line-height:1.2}
+.px{width:44px;height:44px;border-radius:50%;background:var(--ink);display:grid;place-items:center}
+@media(max-width:760px){.info{grid-template-columns:1fr auto;}.info .c,.info .px{display:none}}
+
+/* yellow banner */
+.banner{position:relative;background:var(--yellow);border-radius:4px;padding:clamp(40px,8vw,84px) 24px;text-align:center;margin-top:8px}
+.banner h2{font-weight:500;font-size:clamp(1.9rem,5.6vw,4.4rem);letter-spacing:-.035em;line-height:1.02;text-transform:uppercase}
+.banner h2 em{font-style:normal;font-weight:800}
+.banner .chk{position:absolute}
+.banner .tl{left:0;bottom:0}
+.banner .tr{right:0;top:0}
+
+/* section head */
+.sh{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:clamp(56px,9vw,104px)}
+.sh h2{font-size:clamp(1.5rem,3.4vw,2.4rem);font-weight:500;letter-spacing:-.03em;text-transform:uppercase;display:flex;gap:8px;align-items:flex-start}
+
+/* products */
+.prods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:900px){.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.p .img{aspect-ratio:4/5;background:#fff;border-radius:4px;overflow:hidden;position:relative}
+.p img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block;transition:transform .5s}
+.p:hover img{transform:scale(1.04)}
+.p .tag{position:absolute;top:10px;left:10px;background:var(--yellow);font-size:.68rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.p .tag.k{background:var(--ink);color:#fff}
+.p .row{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.01em}
+.p .row span:last-child{color:var(--muted);text-transform:none;font-weight:500;text-align:right}
+@media(max-width:480px){.p .row{flex-direction:column;gap:2px}.p .row span:last-child{text-align:left}}
+.p .d{font-size:.8rem;color:var(--muted);margin-top:2px}
+
+/* fits */
+.fits{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+@media(max-width:700px){.fits{grid-template-columns:1fr}}
+.fit{background:var(--card);border-radius:4px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:1fr auto;gap:16px;align-items:end;min-height:200px}
+.fit h3{font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:500;letter-spacing:-.03em;line-height:1.05;text-transform:uppercase}
+.fit p{font-size:.86rem;color:var(--muted);margin-top:10px;max-width:20rem}
+.fit .n{background:var(--yellow);font-size:.72rem;font-weight:700;text-transform:uppercase;padding:6px 12px;border-radius:2px;align-self:start;grid-column:1/3;justify-self:start}
+.fit .go{width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--yellow);display:grid;place-items:center;font-weight:700}
+
+/* ticket / order */
+.offer{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(20px,4vw,48px);background:var(--yellow);border-radius:20px;padding:clamp(24px,5vw,64px);margin-top:clamp(56px,9vw,104px);position:relative;overflow:hidden}
+@media(max-width:860px){.offer{grid-template-columns:1fr}}
+.offer h2{font-size:clamp(2rem,5vw,3.8rem);font-weight:500;letter-spacing:-.035em;line-height:1;text-transform:uppercase}
+.offer h2 b{font-weight:800}
+.offer .lead{margin-top:16px;max-width:24rem;font-size:.95rem}
+.ticket{background:var(--card);border-radius:14px;position:relative;display:grid;min-width:0}
+.ticket::before,.ticket::after{content:"";position:absolute;width:26px;height:26px;border-radius:50%;background:var(--yellow);top:var(--cut,60px);margin-top:-13px}
+.ticket::before{left:-13px}.ticket::after{right:-13px}
+.t-top{padding:22px 26px 20px;border-bottom:2px dashed var(--ink);display:flex;justify-content:space-between;gap:12px;align-items:flex-end}
+.t-top b{font-size:1.2rem;letter-spacing:-.02em;font-weight:800;text-transform:uppercase}
+.t-top span{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.t-body{padding:22px 26px 24px;display:grid;gap:14px;min-width:0}
+.bars{height:34px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 5px,var(--ink) 5px 6px,transparent 6px 10px,var(--ink) 10px 13px,transparent 13px 16px);border-radius:2px}
+form{display:grid;gap:14px;min-width:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:480px){.two{grid-template-columns:1fr}}
+label{display:grid;gap:5px;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;min-width:0}
+input,select,textarea{font:500 .95rem var(--f);padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%;min-width:0;text-transform:none;letter-spacing:0}
+textarea{min-height:72px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--ink);border-color:transparent}
+.out{background:var(--bg);border-radius:8px;padding:12px 14px;font-size:.84rem;white-space:pre-wrap;min-height:3rem}
+.note{font-size:.78rem;color:var(--muted)}
+
+/* promise */
+.prom{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+@media(max-width:800px){.prom{grid-template-columns:1fr}}
+.pr{border-top:2px solid var(--ink);padding-top:16px}
+.pr b{display:block;font-size:1.15rem;font-weight:600;letter-spacing:-.02em}
+.pr p{color:var(--muted);font-size:.92rem;margin-top:6px}
+.verse{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,5vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px);background:var(--ink);color:#fff;border-radius:4px;padding:clamp(28px,6vw,72px)}
+.badge{width:clamp(110px,16vw,190px);aspect-ratio:1;border-radius:50%;background:var(--yellow);color:var(--ink);display:grid;place-items:center;text-align:center;font-weight:800;font-size:clamp(.7rem,1.3vw,.95rem);letter-spacing:.04em;text-transform:uppercase;line-height:1.15;padding:12px}
+.verse blockquote{margin:0;font-size:clamp(1.3rem,3vw,2.2rem);font-weight:500;letter-spacing:-.025em;line-height:1.18}
+.verse cite{display:block;margin-top:14px;font-style:normal;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow)}
+@media(max-width:600px){.verse{grid-template-columns:1fr}}
+
+/* faq */
+.faq{margin-top:24px;border-bottom:1px solid var(--line)}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-size:1.1rem;font-weight:500;letter-spacing:-.01em;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;font-weight:300;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--muted);max-width:42rem}
+
+/* footer */
+.foot{background:var(--yellow);margin-top:clamp(56px,9vw,104px);padding-block:clamp(32px,6vw,64px) 28px}
+.word{font-weight:800;font-size:clamp(2.2rem,9.2vw,8.2rem);letter-spacing:-.05em;line-height:.9;text-transform:uppercase;white-space:nowrap}
+.fgrid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:clamp(24px,5vw,56px);align-items:flex-end}
+.join{display:flex;gap:8px;max-width:26rem;width:100%;flex-wrap:wrap}
+.join input{flex:1 1 180px;border:0;border-radius:999px;background:#fff;padding:13px 18px}
+.join-msg{font-size:.85rem;font-weight:600;min-height:1.3em;margin-top:8px}
+.fl{display:grid;gap:6px;font-size:.9rem;font-weight:500}
+.fl a:hover{text-decoration:underline;text-underline-offset:3px}
+.copy{margin-top:28px;font-size:.75rem;font-weight:600;letter-spacing:.04em;text-transform:uppercase;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* hybrid additions */
+.head{text-align:center;padding-block:clamp(36px,7vw,88px) 0}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.16em;color:var(--muted)}
+.head h1{font-weight:800;font-size:clamp(2.5rem,7vw,5.6rem);letter-spacing:-.045em;line-height:.98;margin-top:16px;text-wrap:balance}
+.hl{background:linear-gradient(transparent 14%,var(--yellow) 14%,var(--yellow) 92%,transparent 92%);padding:0 .1em;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:600;letter-spacing:-.01em}
+.head .sub{max-width:32rem;margin:20px auto 0;color:var(--muted);font-size:clamp(1rem,1.3vw,1.15rem)}
+.head .cta{display:flex;gap:18px;justify-content:center;align-items:center;margin-top:26px;flex-wrap:wrap}
+.ghostlink{font-weight:600;font-size:.9rem;text-decoration:underline;text-underline-offset:5px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+@media(max-width:800px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border-radius:4px;padding:clamp(20px,3vw,32px)}
+.step b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--yellow);font-weight:800}
+.step h3{font-size:1.3rem;font-weight:600;letter-spacing:-.025em;margin-top:40px}
+.step p{color:var(--muted);font-size:.93rem;margin-top:6px}
+@media(min-width:1600px){html{font-size:18px}.wrap{max-width:1480px}}
+
+
+/* ---------- motion system ---------- */
+:root{interpolate-size:allow-keywords;--ease:cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes sweep{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes cardIn{from{transform:translate3d(70%,0,0);opacity:0}}
+@keyframes swIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes ghostIn{from{opacity:0;transform:translateX(5%)}to{opacity:1;transform:none}}
+@keyframes tick{0%{background-position:0 0}50%{background-position:calc(var(--s,56px)/4) 0}100%{background-position:0 0}}
+@keyframes pIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(34px)}to{opacity:1;transform:none}}
+@keyframes letter{from{transform:translateY(80%);opacity:0}to{transform:none;opacity:1}}
+
+/* intro */
+.bar{animation:fade .8s var(--ease) both}
+.head h1 .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.head h1 .w>span{display:inline-block;animation:up 1s var(--ease) both;animation-delay:calc(var(--d)*80ms + 150ms)}
+.head h1 .hl{position:relative;background:none;display:inline-block}
+.head h1 .hl::before{content:"";position:absolute;inset:14% 0 8% 0;background:var(--yellow);transform-origin:left;animation:sweep .8s var(--ease) both;animation-delay:.95s;z-index:-1}
+.head .eyebrow,.head .sub,.head .cta{animation:swIn .9s var(--ease) both}
+.head .eyebrow{animation-delay:.05s}.head .sub{animation-delay:.7s}.head .cta{animation-delay:.85s}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.links a:hover::after{transform:scaleX(1)}
+.links a:hover{text-decoration:none}
+.pill{transition:transform .25s var(--ease),box-shadow .25s}
+.pill:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.pill b{transition:transform .3s var(--ease)}
+.pill:hover b{transform:translateX(3px)}
+
+/* rack */
+.rack{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(12px,4vw,56px);align-items:center;margin-top:clamp(24px,4vw,48px);overflow:hidden}
+.ghost{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;user-select:none;z-index:0}
+.ghost span{font-weight:800;font-size:clamp(5rem,20vw,19rem);letter-spacing:-.05em;line-height:.8;color:var(--ghost);text-transform:uppercase;white-space:nowrap}
+.ghost span.in{animation:ghostIn .9s var(--ease) both}
+.stage{position:relative;z-index:1;width:100%;max-width:640px;aspect-ratio:1/1;margin-inline:auto;touch-action:pan-y;perspective:1400px;outline-offset:-6px;cursor:grab}
+.rail{position:absolute;left:30%;top:calc(8% - 12px);width:72%;height:2px;background:var(--ink);transform-origin:0 50%;transform:rotate(-8.4deg);border-radius:2px}
+.card{position:absolute;left:6%;top:8%;width:56%;aspect-ratio:4/5;margin:0;list-style:none;
+  transform:translate3d(calc(var(--o,0)*17%),calc(var(--o,0)*-2%),0) scale(calc(1 - var(--o,0)*.06));transform-origin:50% 0;
+  z-index:calc(10 - var(--o,0));filter:brightness(calc(1 - var(--o,0)*.07));
+  transition:transform .85s var(--ease),filter .85s var(--ease),opacity .5s ease;
+  animation:cardIn 1.1s var(--ease) backwards;animation-delay:calc(var(--o,0)*130ms + 350ms)}
+.card .hang{position:absolute;left:50%;top:-13px;width:34px;height:13px;margin-left:-17px;border:2px solid var(--ink);border-bottom:0;border-radius:17px 17px 0 0}
+.card .ph{position:absolute;inset:0;overflow:hidden;border-radius:6px;background:#fff;box-shadow:0 22px 40px -18px rgba(0,0,0,.35)}
+.card img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block;pointer-events:none}
+.card.out{transform:translate3d(-75%,4%,0) rotate(-9deg);opacity:0}
+.card.from{transform:translate3d(-75%,4%,0) rotate(-9deg);opacity:0}
+.card.snap{transition:none!important;opacity:0}
+.side{position:relative;z-index:1;display:grid;gap:14px;align-content:center;padding-bottom:12px}
+.count{display:flex;align-items:center;gap:12px;font-size:.78rem;font-weight:700;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+.bar2{flex:1;height:2px;background:var(--line);max-width:160px;position:relative;overflow:hidden}
+.bar2 i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transition:transform .8s var(--ease)}
+.side .kind{display:inline-block;background:var(--yellow);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:2px;justify-self:start}
+.side h2{font-size:clamp(1.9rem,3.8vw,3.2rem);font-weight:500;letter-spacing:-.04em;line-height:1;text-transform:uppercase}
+.side p.d{color:var(--muted);max-width:26rem;font-size:.98rem}
+.side .acts{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.side.go .sw{animation:swIn .75s var(--ease) both;animation-delay:calc(var(--k)*70ms)}
+.arrows{display:flex;gap:8px;margin-top:10px}
+.arr{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 1.05rem var(--f);cursor:pointer;transition:background .25s,color .25s,transform .25s var(--ease)}
+.arr:hover{background:var(--ink);color:var(--yellow);transform:scale(1.06)}
+.hint{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+@media(max-width:860px){.rack{grid-template-columns:1fr}.stage{max-width:520px}.side{padding-inline:2px}}
+
+/* banner checker ticks */
+.chk{--s:56px;width:var(--s);height:var(--s);background-size:calc(var(--s)/2) calc(var(--s)/2);animation:tick 1.4s steps(1,end) infinite}
+.chk.s{--s:28px;width:var(--s);height:var(--s)}
+@media(max-width:600px){.banner .chk{--s:36px;width:36px;height:36px}}
+
+/* tabs + products */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tab{font:600 .8rem var(--f);letter-spacing:.04em;text-transform:uppercase;padding:9px 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;transition:background .25s,color .25s}
+.tab:hover{background:var(--line)}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--yellow)}
+.prods{transition:none}
+.prods .p{transition:opacity .22s ease,transform .22s ease}
+.prods.fade .p{opacity:0;transform:scale(.96)}
+.p.enter{animation:pIn .6s var(--ease) both;animation-delay:calc(var(--k,0)*70ms)}
+.p{cursor:pointer;display:block}
+.p .img{transition:transform .5s var(--ease),box-shadow .5s}
+.p:hover .img{transform:translateY(-6px);box-shadow:0 20px 34px -18px rgba(0,0,0,.4)}
+.p .qv{position:absolute;left:10px;right:10px;bottom:10px;background:var(--ink);color:var(--yellow);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:10px;border-radius:999px;transform:translateY(160%);transition:transform .45s var(--ease)}
+.p:hover .qv,.p:focus-visible .qv{transform:none}
+
+/* detail panel */
+.scrim{position:fixed;inset:0;background:rgba(10,10,10,.5);opacity:0;pointer-events:none;transition:opacity .45s ease;z-index:50}
+.panel{position:fixed;top:0;right:0;bottom:0;width:min(480px,100%);background:var(--bg);z-index:51;transform:translateX(102%);transition:transform .65s var(--ease);overflow-y:auto;padding:max(20px,env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) 24px;display:grid;gap:18px;align-content:start;visibility:hidden}
+body.open .scrim{opacity:1;pointer-events:auto}
+body.open .panel{transform:none;visibility:visible}
+.panel .top{display:flex;justify-content:space-between;align-items:center;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.panel .x{display:inline-flex;gap:8px;align-items:center;background:none;border:0;font:700 .72rem var(--f);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
+.panel .pimg{align-self:start;width:100%;height:0;padding-top:125%;border-radius:6px;overflow:hidden;background:#fff;position:relative}
+.panel .pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block}
+.panel h3{font-size:clamp(1.8rem,5vw,2.4rem);font-weight:500;letter-spacing:-.04em;text-transform:uppercase;line-height:1}
+.panel .pk{display:inline-block;background:var(--yellow);font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:5px 11px;border-radius:2px;margin-bottom:12px}
+.panel p{color:var(--muted)}
+.panel dl{margin:0;display:grid;gap:0;font-size:.88rem}
+.panel dl div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}
+.panel dt{font-weight:700;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem;padding-top:2px}
+.panel dd{margin:0;text-align:right}
+body.open .panel .pimg,body.open .panel h3,body.open .panel .pk,body.open .panel p,body.open .panel dl,body.open .panel .pact{animation:swIn .8s var(--ease) both}
+body.open .panel .pimg{animation-delay:.15s}body.open .panel .pk{animation-delay:.25s}body.open .panel h3{animation-delay:.3s}body.open .panel p{animation-delay:.36s}body.open .panel dl{animation-delay:.42s}body.open .panel .pact{animation-delay:.5s}
+
+/* scroll-driven reveals (progressive: content is visible if unsupported) */
+@supports (animation-timeline:view()){
+  .rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+  .lt{display:inline-block;animation:letter linear both;animation-timeline:view();animation-range:entry calc(var(--i)*3%) entry calc(60% + var(--i)*2%)}
+  .ghost span{animation:none}
+}
+.word{overflow:hidden;padding-bottom:.06em}
+
+
+/* circle icons */
+.ic{flex:none;width:38px;height:38px;border-radius:50%;background:var(--yellow);display:inline-grid;place-items:center;color:var(--ink);transition:transform .5s var(--ease),background .3s,color .3s}
+.ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+summary{justify-content:flex-start;gap:14px}
+summary::after{margin-left:auto}
+summary:hover .ic,details[open] .ic{background:var(--ink);color:var(--yellow);transform:rotate(-12deg) scale(1.06)}
+details p{padding-left:52px}
+.pr .ic{margin-bottom:14px}
+.pr:hover .ic{background:var(--ink);color:var(--yellow);transform:rotate(-12deg) scale(1.06)}
+
+/* smooth FAQ */
+details::details-content{height:0;overflow:clip;transition:height .4s var(--ease),content-visibility .4s allow-discrete}
+details[open]::details-content{height:auto}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+<div id="page">
+
+
+<div class="wrap" id="top">
+  <header class="bar">
+    <a class="brand" href="#top">TBY</a>
+    <nav class="links" aria-label="Main">
+      <a href="#top">{ Home }</a>
+      <a href="#collection">{ Collection }</a>
+      <a href="#how">{ How it works }</a>
+      <a href="#promise">{ Promise }</a>
+      <a href="#faq">{ FAQ }</a>
+    </nav>
+    <a class="pill bar-end" href="#order">Order <b>&rarr;</b></a>
+  </header>
+
+  <div class="head">
+    <div class="eyebrow up">P Collection &middot; Christ Identity</div>
+    <h1><span class="w" style="--d:0"><span>Your</span></span> <span class="w" style="--d:1"><span>verse.</span></span> <span class="w" style="--d:2"><span>Your</span></span> <span class="w" style="--d:3"><span>tee.</span></span><br><span class="w" style="--d:4"><span>Your</span></span> <span class="w" style="--d:5"><span><span class="hl">identity.</span></span></span></h1>
+    <p class="sub">Custom P-Tees where scripture meets streetwear, designed around you.</p>
+    <div class="cta"><a class="pill" href="#order">Order yours <b>&rarr;</b></a><a class="ghostlink" href="#collection">See the drops</a></div>
+  </div>
+
+  <section class="rack" id="rack" aria-roledescription="carousel" aria-label="Featured tees">
+    <div class="ghost" aria-hidden="true"><span id="ghost">Branded</span></div>
+    <div class="stage" id="stage" tabindex="0" aria-label="Tee rack. It changes on its own. Tap, swipe, use the arrow keys or the buttons to move faster.">
+      <div class="rail" aria-hidden="true"></div>
+      <ul style="margin:0;padding:0" id="cards">
+        <li class="card"><i class="hang"></i><div class="ph"><img src="img/citizen-of-heaven.jpg" alt="Citizen of Heaven custom tee" width="736" height="981"></div></li>
+        <li class="card"><i class="hang"></i><div class="ph"><img src="img/branded-you.jpg" alt="The Branded You premade tee" width="1000" height="1250"></div></li>
+        <li class="card"><i class="hang"></i><div class="ph"><img src="img/matheteusate.jpg" alt="Mathéteúsate Series tee on a mannequin" width="1000" height="750"></div></li>
+        <li class="card"><i class="hang"></i><div class="ph"><img src="img/spirit-being.jpg" alt="Next drop preview" width="736" height="938"></div></li>
+      </ul>
+    </div>
+    <div class="side go" id="side" aria-live="polite">
+      <div class="count sw" style="--k:0"><span id="cnt">01 / 04</span><span class="bar2"><i id="prog"></i></span></div>
+      <span class="kind sw" id="kind" style="--k:1">Custom Tee</span>
+      <h2 class="sw" id="nm" style="--k:2">Citizen of Heaven</h2>
+      <p class="d sw" id="ds" style="--k:3"></p>
+      <div class="acts sw" style="--k:4">
+        <button class="pill" type="button" id="view">View details <b>&rarr;</b></button>
+        <a class="pill y" href="#order" id="ordThis">Order this tee <b>&rarr;</b></a>
+      </div>
+      <div class="arrows sw" style="--k:5"><button class="arr" type="button" id="prev" aria-label="Previous tee">&larr;</button><button class="arr" type="button" id="next" aria-label="Next tee">&rarr;</button></div>
+      <div class="hint sw" style="--k:6">Tap the rack &middot; Swipe &middot; Explore</div>
+    </div>
+  </section>
+
+  <div class="banner">
+    <i class="chk tl" aria-hidden="true"></i><i class="chk tr" aria-hidden="true"></i>
+    <h2 class="rv">Wear your<br><em>Christ identity</em> collection</h2>
+  </div>
+
+  <div class="sh" id="collection">
+    <h2>The essential collection <i class="chk s" aria-hidden="true"></i></h2>
+    <a class="pill" href="#order">See more <b>&rarr;</b></a>
+  </div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter collection">
+    <button class="tab" type="button" aria-pressed="true" data-f="all">All</button>
+    <button class="tab" type="button" aria-pressed="false" data-f="custom">Custom</button>
+    <button class="tab" type="button" aria-pressed="false" data-f="premade">Premade</button>
+    <button class="tab" type="button" aria-pressed="false" data-f="verse">Verse</button>
+  </div>
+  <div class="prods" id="prods">
+    <a class="p" href="#order" data-open="0" data-cat="custom">
+      <div class="img"><span class="tag">Made for you</span><img src="img/citizen-of-heaven.jpg" alt="Citizen of Heaven custom tee" loading="lazy"><span class="qv">Quick view</span></div>
+      <div class="row"><span>Citizen of Heaven</span><span>Ask for price</span></div>
+      <div class="d">Custom Tee</div>
+    </a>
+    <a class="p" href="#order" data-open="1" data-cat="premade">
+      <div class="img"><span class="tag k">Ready to ship</span><img src="img/branded-you.jpg" alt="The Branded You tee" loading="lazy"><span class="qv">Quick view</span></div>
+      <div class="row"><span>The Branded You</span><span>Ask for price</span></div>
+      <div class="d">Premade Drop</div>
+    </a>
+    <a class="p" href="#order" data-open="2" data-cat="verse">
+      <div class="img"><img src="img/matheteusate.jpg" alt="Mathéteúsate Series tee" loading="lazy"><span class="qv">Quick view</span></div>
+      <div class="row"><span>Mathéteúsate Series</span><span>Ask for price</span></div>
+      <div class="d">Verse Tee</div>
+    </a>
+    <div class="p" tabindex="0" role="button" data-open="3" data-cat="premade">
+      <div class="img"><span class="tag k">Coming soon</span><img src="img/spirit-being.jpg" alt="Next drop preview" loading="lazy"><span class="qv">Quick view</span></div>
+      <div class="row"><span>Next drop</span><span>Join the list</span></div>
+      <div class="d">Premade Drop</div>
+    </div>
+  </div>
+
+  <div class="sh" id="how">
+    <h2>How it works <i class="chk s" aria-hidden="true"></i></h2>
+  </div>
+  <div class="rv steps">
+    <div class="step"><b>1</b><h3>Pick your verse</h3><p>Bring a verse that means something to you. No verse yet? We will suggest a few.</p></div>
+    <div class="step"><b>2</b><h3>Choose colour and size</h3><p>Tell us the tee colour and size. We confirm the design with you before anything is printed.</p></div>
+    <div class="step"><b>3</b><h3>We make it, you wear it</h3><p>Your tee is printed, packed and delivered to you.</p></div>
+  </div>
+
+  <section class="offer rv" id="order" aria-label="Order">
+    <div>
+      <h2>Start your<br><b>P-Tee</b></h2>
+      <p class="lead">Fill in your ticket. It turns into a ready-to-send message for WhatsApp or Instagram DM.</p>
+    </div>
+    <div class="ticket" style="--cut:64px">
+      <div class="t-top"><b>TBY Order</b><span>P Collection</span></div>
+      <form class="t-body" id="orderForm" autocomplete="off">
+        <label for="oTee">Which tee?<input id="oTee" placeholder="e.g. Citizen of Heaven, or a new custom design"></label>
+        <label for="oName">Your name<input id="oName" placeholder="e.g. Tolu"></label>
+        <label for="oVerse">Verse or message<textarea id="oVerse" placeholder="e.g. Isaiah 40:31, or your own words"></textarea></label>
+        <div class="two">
+          <label for="oColour">Tee colour<select id="oColour"><option>Black</option><option>White</option><option>Cream</option><option>Navy</option><option>Washed grey</option></select></label>
+          <label for="oSize">Size<select id="oSize"><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select></label>
+        </div>
+        <label for="oCountry">Delivery location<input id="oCountry" placeholder="City, country"></label>
+        <div class="bars" aria-hidden="true"></div>
+        <div class="out" id="orderOut" aria-live="polite"></div>
+        <button class="pill y" type="submit">Copy order message <b>&rarr;</b></button>
+        <div class="note" id="orderNote">Paste the message into WhatsApp or Instagram DM.</div>
+      </form>
+    </div>
+  </section>
+
+  <div class="sh" id="promise">
+    <h2>The TBY promise <i class="chk s" aria-hidden="true"></i></h2>
+  </div>
+  <div class="rv prom">
+    <div class="pr"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>You approve the design first</b><p>Nothing goes to print until you have seen it and said yes.</p></div>
+    <div class="pr"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.8l6-.7z"/></svg></span><b>Quality you can feel</b><p>Soft, heavy cotton and prints that hold up wash after wash.</p></div>
+    <div class="pr"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M6.5 9h11"/></svg></span><b>Words that mean something</b><p>Every verse is placed with care, never as decoration.</p></div>
+  </div>
+
+  <div class="rv verse">
+    <div class="badge" aria-hidden="true">Christ<br>Identity</div>
+    <blockquote>&ldquo;You are a chosen generation, a royal priesthood, a holy nation, His own special people.&rdquo;<cite>1 Peter 2:9</cite></blockquote>
+  </div>
+
+  <div class="sh" id="faq">
+    <h2>Good to know <i class="chk s" aria-hidden="true"></i></h2>
+  </div>
+  <div class="rv faq">
+    <details><summary><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1.1-1.4 2.2"/><circle cx="12" cy="18" r=".6" fill="currentColor" stroke-width="1.6"/></svg></span>How does a custom P-Tee order work?</summary><p>Send us your verse and preferences using the order ticket above. We design it, share a preview for your approval, then print and deliver.</p></details>
+    <details><summary><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1.1-1.4 2.2"/><circle cx="12" cy="18" r=".6" fill="currentColor" stroke-width="1.6"/></svg></span>Do you ship outside Nigeria?</summary><p>Yes. Add your country to your order and we will confirm delivery options and cost with you.</p></details>
+    <details><summary><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1.1-1.4 2.2"/><circle cx="12" cy="18" r=".6" fill="currentColor" stroke-width="1.6"/></svg></span>Can I choose my tee colour and size?</summary><p>Yes. Pick both on the ticket. If you are unsure of your size, ask and we will help.</p></details>
+    <details><summary><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9.2 9.2a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1.1-1.4 2.2"/><circle cx="12" cy="18" r=".6" fill="currentColor" stroke-width="1.6"/></svg></span>What if I don't have a verse? Can you suggest one?</summary><p>Of course. Tell us what you are walking through or what you love about your faith, and we will suggest verses that fit.</p></details>
+  </div>
+</div>
+
+<footer class="foot" id="join">
+  <div class="wrap">
+    <div class="word">The Branded You</div>
+    <div class="fgrid">
+      <div>
+        <div style="font-weight:600;margin-bottom:10px" class="up">Be first to know about new drops</div>
+        <form class="join" id="joinForm">
+          <label for="jContact" style="position:absolute;left:-9999px">WhatsApp number or email</label>
+          <input id="jContact" placeholder="WhatsApp number or email" required>
+          <button class="pill" type="submit">Join <b>&rarr;</b></button>
+        </form>
+        <div class="join-msg" id="joinMsg" aria-live="polite"></div>
+      </div>
+      <div class="fl">
+        <a href="#order">Place an order</a>
+        <a href="#collection">See the collection</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="copy"><span>&copy; 2026 The Branded You</span><span>Christ Identity</span></div>
+  </div>
+</footer>
+
+</div>
+<div class="scrim" id="scrim"></div>
+<aside class="panel" id="panel" role="dialog" aria-modal="true" aria-labelledby="pTitle" aria-hidden="true">
+  <div class="top"><span id="pCnt">01 / 04</span><button class="x" type="button" id="pClose">Back to collection &#10005;</button></div>
+  <div class="pimg"><img id="pImg" alt="" src="img/citizen-of-heaven.jpg"></div>
+  <div><span class="pk" id="pKind">Custom Tee</span><h3 id="pTitle">Citizen of Heaven</h3></div>
+  <p id="pDesc"></p>
+  <dl>
+    <div><dt>Colours</dt><dd>Black, White, Cream, Navy, Washed grey</dd></div>
+    <div><dt>Sizes</dt><dd>S to XXL</dd></div>
+    <div><dt>Price</dt><dd>Ask us</dd></div>
+    <div><dt>Delivery</dt><dd>Confirmed when you order</dd></div>
+  </dl>
+  <div class="pact"><a class="pill y" href="#order" id="pOrder">Order this tee <b>&rarr;</b></a></div>
+</aside>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var items=[
+    {nm:'Citizen of Heaven',kind:'Custom Tee',ghost:'Citizen',d:'A back-print tee about where our citizenship lies. Built as a custom piece, designed around you.',cat:'custom',img:'img/citizen-of-heaven.jpg'},
+    {nm:'The Branded You',kind:'Premade Drop',ghost:'Branded',d:'Oversized black tee with the Christ Identity back print. Ready to ship.',cat:'premade',img:'img/branded-you.jpg'},
+    {nm:'Mathéteúsate Series',kind:'Verse Tee',ghost:'Series',d:'A series tee for a teaching season. Ask us about a batch for your group or ministry.',cat:'verse',img:'img/matheteusate.jpg'},
+    {nm:'Next drop',kind:'Coming soon',ghost:'Soon',d:'Something new is on the way. Join the drop list below to hear first.',cat:'premade',img:'img/spirit-being.jpg'}
+  ];
+  var n=items.length,active=0,busy=false,timer=null,lastFocus=null;
+  var cards=[].slice.call(document.querySelectorAll('#cards .card'));
+  function pad(x){return (x<10?'0':'')+x}
+  function setO(){cards.forEach(function(c,i){c.style.setProperty('--o',(i-active+n)%n)})}
+  function retrigger(el,cls){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls)}
+  function updateSide(){
+    var it=items[active];
+    $('cnt').textContent=pad(active+1)+' / '+pad(n);
+    $('prog').style.transform='scaleX('+((active+1)/n)+')';
+    $('kind').textContent=it.kind;$('nm').textContent=it.nm;$('ds').textContent=it.d;
+    var g=$('ghost');g.textContent=it.ghost;retrigger(g,'in');
+    retrigger($('side'),'go');
+    $('ordThis').textContent='';
+    $('ordThis').innerHTML=(it.cat==='premade'&&it.kind==='Coming soon'?'Join the drop list':'Order this tee')+' <b>&rarr;</b>';
+    $('ordThis').setAttribute('href',it.kind==='Coming soon'?'#join':'#order');
+  }
+  function go(dir){
+    if(busy)return;busy=true;
+    if(dir>0){
+      var front=cards[active];front.classList.add('out');
+      active=(active+1)%n;
+      cards.forEach(function(c,i){if(c!==front)c.style.setProperty('--o',(i-active+n)%n)});
+      setTimeout(function(){
+        front.classList.add('snap');
+        front.style.setProperty('--o',(cards.indexOf(front)-active+n)%n);
+        front.classList.remove('out');void front.offsetWidth;front.classList.remove('snap');
+        busy=false;
+      },reduce?0:520);
+    }else{
+      var back=cards[(active+n-1)%n];
+      back.classList.add('snap','from');void back.offsetWidth;
+      active=(active+n-1)%n;setO();
+      back.classList.remove('snap');void back.offsetWidth;back.classList.remove('from');
+      setTimeout(function(){busy=false},reduce?0:600);
+    }
+    updateSide();
+  }
+  function pauseAuto(){clearInterval(timer);timer=null}
+  function startAuto(){if(reduce)return;clearInterval(timer);timer=setInterval(function(){if(!document.body.classList.contains('open')&&!document.hidden)go(1)},3800)}
+  function stopAuto(){startAuto()} /* any interaction just restarts the timer, it never stops the rack */
+  setO();updateSide();startAuto();
+  $('next').addEventListener('click',function(){stopAuto();go(1)});
+  $('prev').addEventListener('click',function(){stopAuto();go(-1)});
+  var stage=$('stage'),sx=null;
+  stage.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){stopAuto();go(1)}if(e.key==='ArrowLeft'){stopAuto();go(-1)}});
+  stage.addEventListener('pointerdown',function(e){sx=e.clientX;stopAuto()});
+  window.addEventListener('pointerup',function(e){if(sx===null)return;var dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)go(dx<0?1:-1);else if(e.target.closest&&e.target.closest('#stage')){go(1);startAuto()}});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting)startAuto();else pauseAuto()})},{threshold:.05}).observe($('rack'))}
+  document.addEventListener('visibilitychange',function(){if(!document.hidden)startAuto()});
+
+  /* detail panel */
+  function openPanel(i){
+    pauseAuto();lastFocus=document.activeElement;
+    var it=items[i];
+    $('pCnt').textContent=pad(i+1)+' / '+pad(n);
+    $('pImg').src=it.img;$('pImg').alt=it.nm;
+    $('pKind').textContent=it.kind;$('pTitle').textContent=it.nm;$('pDesc').textContent=it.d;
+    $('pOrder').setAttribute('data-tee',it.nm);
+    document.body.classList.add('open');
+    $('panel').setAttribute('aria-hidden','false');
+    $('page').setAttribute('inert','');
+    setTimeout(function(){$('pClose').focus()},60);
+    $('pOrder').dataset.i=i;
+  }
+  function closePanel(){
+    document.body.classList.remove('open');
+    $('panel').setAttribute('aria-hidden','true');
+    $('page').removeAttribute('inert');
+    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+    startAuto();
+  }
+  $('view').addEventListener('click',function(){openPanel(active)});
+  $('pClose').addEventListener('click',closePanel);
+  $('scrim').addEventListener('click',closePanel);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.body.classList.contains('open'))closePanel()});
+  function prefill(name){
+    if(name&&items.some(function(x){return x.nm===name&&x.kind!=='Coming soon'}))$('oTee').value=name;
+    render();
+  }
+  $('pOrder').addEventListener('click',function(e){
+    var i=+this.dataset.i;
+    if(items[i].kind==='Coming soon'){e.preventDefault();closePanel();setTimeout(function(){$('join').scrollIntoView({behavior:reduce?'auto':'smooth'})},50);return}
+    e.preventDefault();var nm=items[i].nm;closePanel();prefill(nm);
+    setTimeout(function(){$('order').scrollIntoView({behavior:reduce?'auto':'smooth'})},50);
+  });
+  $('ordThis').addEventListener('click',function(){if(items[active].kind!=='Coming soon')prefill(items[active].nm)});
+
+  /* collection filter + quick view */
+  var prods=[].slice.call(document.querySelectorAll('#prods .p'));
+  prods.forEach(function(p){
+    function act(e){e.preventDefault();openPanel(+p.getAttribute('data-open'))}
+    p.addEventListener('click',act);
+    p.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' ')act(e)});
+  });
+  var grid=$('prods');
+  document.getElementById('tabs').addEventListener('click',function(e){
+    var b=e.target.closest('.tab');if(!b)return;
+    [].forEach.call(document.querySelectorAll('.tab'),function(t){t.setAttribute('aria-pressed',t===b?'true':'false')});
+    var f=b.getAttribute('data-f');
+    grid.classList.add('fade');
+    setTimeout(function(){
+      var k=0;
+      prods.forEach(function(p){
+        var show=f==='all'||p.getAttribute('data-cat')===f;
+        p.hidden=!show;p.classList.remove('enter');
+        if(show){p.style.setProperty('--k',k++);void p.offsetWidth;p.classList.add('enter')}
+      });
+      grid.classList.remove('fade');
+    },reduce?0:230);
+  });
+
+  /* footer wordmark letters (scroll-driven where supported) */
+  if(window.CSS&&CSS.supports&&CSS.supports('animation-timeline:view()')){
+    var w=document.querySelector('.word'),t=w.textContent,out='';
+    for(var i=0;i<t.length;i++){var c=t[i];out+=c===' '?' ':'<span class="lt" style="--i:'+i+'">'+c+'</span>'}
+    w.setAttribute('aria-label',t);w.innerHTML=out;
+  }
+
+  /* order message */
+  var ids=['oTee','oName','oVerse','oColour','oSize','oCountry'];
+  function msg(){
+    var tee=$('oTee').value.trim(),n=$('oName').value.trim(),v=$('oVerse').value.trim(),c=$('oColour').value,s=$('oSize').value,l=$('oCountry').value.trim();
+    return "Hi TheBrandedYou! I'd like to order a tee.\n"
+      +"Tee: "+(tee||"Custom P-Tee")+"\nName: "+(n||"-")+"\nVerse/message: "+(v||"Please suggest one")+"\nColour: "+c+"\nSize: "+s+"\nDelivery to: "+(l||"-");
+  }
+  function render(){$('orderOut').textContent=msg()}
+  ids.forEach(function(i){$(i).addEventListener('input',render);$(i).addEventListener('change',render)});
+  render();
+  $('orderForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var t=msg(),note=$('orderNote');
+    function ok(){note.textContent='Copied. Paste it into WhatsApp or Instagram DM.'}
+    function fail(){var r=document.createRange();r.selectNodeContents($('orderOut'));var s=getSelection();s.removeAllRanges();s.addRange(r);note.textContent='Message selected. Copy it and send it to us.'}
+    try{navigator.clipboard.writeText(t).then(ok,fail)}catch(x){fail()}
+  });
+  $('joinForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    $('joinMsg').textContent='Thanks. You are on the list.';
+    $('jContact').value='';
+  });
+})();
+</script>
+
+
+</body></html>
